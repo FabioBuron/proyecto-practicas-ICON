@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bajas</title>
+  <link rel="stylesheet" href="formulario.css">
+</head>
+
+<body>
+  <h1>Introducir nueva baja</h1>
+  <div class="formbold-main-wrapper">
+    <!-- Author: FormBold Team -->
+    <!-- Learn More: https://formbold.com -->
+    <div class="formbold-form-wrapper">
+      <form method="POST">
+        <div class="formbold-input-flex">
+          <div>
+            <label for="nombre" class="formbold-form-label"> Nombre </label>
+            <input type="text" name="nombre" id="nombre" class="formbold-form-input" />
+          </div>
+          <div>
+            <label for="apellido1" class="formbold-form-label"> 1er apellido </label>
+            <input type="text" name="apellido1" id="apellido1" class="formbold-form-input" />
+          </div>
+          <div>
+            <label for="apellido2" class="formbold-form-label"> 2º apellido </label>
+            <input type="text" name="apellido2" id="apellido2" class="formbold-form-input" />
+          </div>
+
+          <div>
+            <label for="inicio" class="formbold-form-label"> Inicio de la baja </label>
+            <input type="date" name="inicio" id="inicio" class="formbold-form-input" />
+          </div>
+          <div>
+            <label for="final" class="formbold-form-label"> Final de la baja </label>
+            <input type="date" name="final" id="final" class="formbold-form-input" />
+          </div>
+          <div>
+            <label for="motivo" class="formbold-form-label"> Motivo </label>
+            <input type="text" name="motivo" id="motivo" class="formbold-form-input" />
+          </div>
+        </div>
+
+
+
+
+
+
+
+        <button class="formbold-btn" id="btnRegistrar">
+          Enviar baja
+        </button>
+      </form>
+    </div>
+  </div>
+  <script src="formulario.js"></script>
+</body>
+
+</html>

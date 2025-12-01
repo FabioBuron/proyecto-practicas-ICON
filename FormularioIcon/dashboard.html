@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="formulario.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+  <table id="table">
+    <thead>
+      <tr>
+        <th colspan="8">Bajas</th>
+      </tr>
+      <tr>
+        <th>#</th>
+        <th>Nombre</th>
+        <th>1 apellido</th>
+        <th>2 apellido</th>
+        <th>Inicio de la baja</th>
+        <th>Fin de la baja</th>
+        <th>Motivo</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+
+    </tbody>
+  </table>
+  <div id="formulario">
+    <h1>Modificar baja</h1>
+    <div class="formbold-main-wrapper">
+
+      <div class="formbold-form-wrapper">
+        <form method="POST">
+          <div class="formbold-input-flex">
+
+            <div>
+              <label for="nombre" class="formbold-form-label"> Nombre </label>
+              <input type="text" name="nombre" id="nombre" class="formbold-form-input" />
+            </div>
+            <div>
+              <label for="apellido1" class="formbold-form-label"> 1er apellido </label>
+              <input type="text" name="apellido1" id="apellido1" class="formbold-form-input" />
+            </div>
+            <div>
+              <label for="apellido2" class="formbold-form-label"> 2º apellido </label>
+              <input type="text" name="apellido2" id="apellido2" class="formbold-form-input" />
+            </div>
+
+            <div>
+              <label for="inicio" class="formbold-form-label"> Inicio de la baja </label>
+              <input type="date" name="inicio" id="inicio" class="formbold-form-input" />
+            </div>
+            <div>
+              <label for="final" class="formbold-form-label"> Final de la baja </label>
+              <input type="date" name="final" id="final" class="formbold-form-input" />
+            </div>
+            <div>
+              <label for="motivo" class="formbold-form-label"> Motivo </label>
+              <input type="text" name="motivo" id="motivo" class="formbold-form-input" />
+            </div>
+          </div>
+
+
+
+
+
+
+
+          <button class="formbold-btn" id="btnModificar">
+            Modificar
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="dashboard.js"></script>
+</body>
+
+</html>
